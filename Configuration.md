@@ -4,9 +4,9 @@ You will need to tell this plugin where to find the BIRT Machine REST Server.  T
 
 - com.innoventsolutions.bmr.password - Credentials for the BIRT Machine REST Server.
 
-- com.innoventsolutions.bmr.resource-dir - Where resource files are kept.  This is a path in the Pentaho file system that will contain files like report libraries, javascript files, and CSS files that are used by BIRT reports.
+- com.innoventsolutions.bmr.resource-dir - Where resource files are kept.  This is a path in the Pentaho file system that will contain files like report libraries, javascript files, and CSS files that are used by BIRT reports. Example: /home/admin/birt-resources.
 
-- com.innoventsolutions.bmr.uri - The URL where the BIRT Machine REST Server can be found.
+- com.innoventsolutions.bmr.uri - The URL where the BIRT Machine REST Server can be found.  Example: http://localhost:9080/bmr.
 
 Add the following line to the beginning of startup.sh located in tomcat/bin. The values are just examples.
 
