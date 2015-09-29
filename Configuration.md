@@ -4,7 +4,7 @@ You will need to tell this plugin where to find the BIRT Machine REST Server.  T
 
 - com.innoventsolutions.bmr.password - Credentials for the BIRT Machine REST Server.
 
-- com.innoventsolutions.bmr.resource-dir - Where resource files are kept.  This would be files like report libraries, javascript files, and CSS files that are used by BIRT reports.
+- com.innoventsolutions.bmr.resource-dir - Where resource files are kept.  This is a path in the Pentaho file system that will contain files like report libraries, javascript files, and CSS files that are used by BIRT reports.
 
 - com.innoventsolutions.bmr.uri - The URL where the BIRT Machine REST Server can be found.
 
