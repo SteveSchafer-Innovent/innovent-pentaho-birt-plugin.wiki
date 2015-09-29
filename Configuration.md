@@ -1,8 +1,8 @@
 You will need to tell this plugin where to find the BIRT Machine REST Server.  This is done by defining three java system properites in Pentaho startup.
 
-- com.innoventsolutions.bmr.username - Credentials for the BIRT Machine REST Server.
+- com.innoventsolutions.bmr.username - User name for the BIRT Machine REST Server.
 
-- com.innoventsolutions.bmr.password - Credentials for the BIRT Machine REST Server.
+- com.innoventsolutions.bmr.password - Password for the BIRT Machine REST Server.
 
 - com.innoventsolutions.bmr.resource-dir - Where resource files are kept.  This is a path in the Pentaho file system that will contain files like report libraries, javascript files, and CSS files that are used by BIRT reports. Example: /home/admin/birt-resources.
 
