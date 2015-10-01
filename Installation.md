@@ -24,4 +24,4 @@ Alternatively if you have made changes to the code, ant can install it for you:
 
 1. Execute build.xml with ant with the targets build, assemble and install.
 
-1. Restart Pentaho.
+1. See [Configuration](Configuration) before you start or restart Pentaho.
