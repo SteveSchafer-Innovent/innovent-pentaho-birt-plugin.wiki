@@ -4,6 +4,8 @@ Then, if you want to modify this code or just look at it in eclipse without anno
 
 This is an eclipse project dependencies on a lot of libraries that it expects to live in its lib and test-lib folders, but after initially cloned, these folders are empty. To populate these folders, execute build.xml with ant on the target "resolve".
 
+Note that to function properly, this plugin needs a Birt Machine REST Server. 
+
 To install this plugin do this:
 
 1. Install Pentaho biserver-ce.  This should include tomcat.
