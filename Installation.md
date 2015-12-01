@@ -12,7 +12,7 @@ To install this plugin do this:
 
 1. Install the BIRT viewer web application into the tomcat webapps folder.  Just putting the war file in there should be enough.
 
-1. Copy package-res and all its contents to biserver-ce/pentaho-solutions/system/ and rename it to birt-reporting-plugin.
+1. Copy package-res and all its contents to biserver-ce/pentaho-solutions/system/ and rename it to birt-reporting-plugin. Warning: make sure only one copy of the plugin exists in the system directory.
 
 1. Copy dist/birt-reporting-classic-core-platform-plugin-TRUNK-SNAPSHOT.jar to biserver-ce/tomcat/webapps/pentaho/WEB-INF/lib/.
 
